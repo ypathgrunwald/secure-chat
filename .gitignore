@@ -56,3 +56,22 @@ bin/
 ### IntelliJ ###
 .idea/
 
+# === Certificates & Keys ===
+*.key
+*.pem
+*.crt
+*.cer
+*.csr
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.truststore
+
+# === OpenSSL / Generated Files ===
+*.der
+*.req
+
+# === Local certificate directories (if you use one) ===
+certs/
+certificates/
